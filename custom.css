@@ -1,0 +1,12 @@
+:root {
+    --color-primary: #0f172a;      /* azul oscuro elegante */
+    --color-secondary: #3b82f6;    /* azul moderno */
+    --color-accent: #22c55e;       /* verde suave */
+    --color-bg: #f1f5f9;
+    --color-text: #1f2937;
+    --color-white: #ffffff;
+    --color-error: #ef4444;
+
+    --radius: 12px;
+    --shadow: 0 10px 25px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Profesional</title>
+    <link rel="stylesheet" href="custom.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Sistema de Registro</h1>
+    <button id="themeToggle" class="theme-btn">🌙</button>
+    <button class="menu-toggle" id="menu-toggle">☰</button>
+</header>
+<nav class="nav" id="nav">
+    <a href="#">Inicio</a>
+    <a href="#">Servicios</a>
+    <a href="#">Contacto</a>
+</nav>
+<main class="container">
+
+    <section class="card">
+
+        <article class="card__header">
+            <h2>Registro de Usuario</h2>
+            <p>Completa todos los campos correctamente</p>
+        </article>
+
+        <form id="formulario" class="form" action="procesar.php" method="POST">
+
+            <div class="form__group">
+                <label>Nombre</label>
+                <input type="text" id="nombre" name="nombre">
+                <span class="error" id="errorNombre"></span>
+            </div>
+
+            <div class="form__group">
+                <label>Correo</label>
+                <input type="email" name="email" required>
+            </div>
+
+            <div class="form__group">
+                <label>Contraseña</label>
+                <input type="password" name="password" required minlength="8">
+            </div>
+
+            <div class="form__group">
+                <label>Teléfono</label>
+                <input type="tel" name="telefono" required>
+            </div>
+
+            <button class="btn" type="submit">Enviar</button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Sistema Web</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BASE
+========================= */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: var(--color-white);
+    text-align: center;
+    padding: 25px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   NAV
+========================= */
+.nav {
+    background: var(--color-white);
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    box-shadow: var(--shadow);
+}
+
+.nav a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* subrayado animado */
+.nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: var(--color-secondary);
+    transition: 0.3s;
+}
+
+.nav a:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+    background: var(--color-white);
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* =========================
+   FORM
+========================= */
+.form__group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* 🔥 INPUTS MÁS MODERNOS */
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e2e8f0;
+    border-radius: var(--radius);
+    outline: none;
+    transition: 0.3s;
+    background: #f8fafc;
+}
+
+/* efecto focus bonito */
+input:focus {
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 8px rgba(59,130,246,0.3);
+    background: white;
+}
+
+/* radio */
+.options {
+    display: flex;
+    gap: 15px;
+}
+
+/* =========================
+   BOTÓN MODERNO (SIN SALTO)
+========================= */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, var(--color-secondary), #2563eb);
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-size: 16px;
+
+    transition: 0.3s ease;
+}
+
+/* hover suave sin mover el botón */
+.btn:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(59,130,246,0.3);
+}
+
+/* =========================
+   ERROR
+========================= */
+.error {
+    color: var(--color-error);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    margin-top: 30px;
+}
+
+/* =========================
+   MENU MOBILE
+========================= */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 220px;
+        background: white;
+        box-shadow: var(--shadow);
+        border-radius: var(--radius);
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .nav a {
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+    }
+}
+
+/* =========================
+   BOTÓN MODO OSCURO
+========================= */
+.theme-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+body.dark {
+    --color-bg: #0f172a;
+    --color-text: #e2e8f0;
+    --color-white: #1e293b;
+}
+
+body.dark .card {
+    background: #1e293b;
+    color: white;
+}
+
+body.dark input {
+    background: #0f172a;
+    color: white;
+    border-color: #334155;
+}
+
+body.dark .nav {
+    background: #1e293b;
+}
+
+body.dark .nav a {
+    color: white;
+}
+
+body.dark .btn {
+    color: #ffffff;
+}
+
+/* MENÚ ANIMADO */
+.nav {
+    transition: all 0.3s ease;
+}
